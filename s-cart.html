@@ -1,0 +1,88 @@
+ <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopping Cart</title>
+<link rel="stylesheet" href="s-cart.css">\
+<link rel="icon" href="../images/1.png">
+</head>
+<body>
+  <div class="cart-container">
+    <h1>Shopping Cart</h1>
+    <table>
+      <thead > 
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="product-info">
+              <img src="../images/s2.jpg" alt="T-Shirt">
+              <div class="product-details">
+                <div class="product-name">Drop-shoulder shirt</div>
+                <small>Size: S · Color: Green</small>
+              </div>
+            </div>
+          </td>
+          <td>$34.95</td>
+          <td>
+            <div class="qty-control">
+          <input type="number" value="1" min="1" />
+          <button class="remove">Remove</button>
+            </div>
+          </td>
+          <td>$34.95</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="product-info">
+              <img src="../images/rashed-paykary-zgvClXYAFcc-unsplash.jpg" alt="Shorts">
+              <div class="product-details">
+                <div class="product-name">Helmet</div>
+                <small>Size: 32 · Color: Black</small>
+              </div>
+            </div>
+          </td>
+          <td>$75.00</td>
+          <td>
+            <div class="qty-control">
+            <input type="number" value="1" min="1" />
+          <button class="remove">Remove</button>
+            </div>
+          </td>
+          <td>$150.00</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="product-info">
+              <img src="../images/8bb578eb-d588-4321-bbdb-e66fd416a026.png" alt="Socks">
+              <div class="product-details">
+                <div class="product-name">T-shirt</div>
+                <small>Size: M · Color: Black</small>
+              </div>
+            </div>
+          </td>
+          <td>$19.95</td>
+          <td>
+            <div class="qty-control">
+            <input type="number" value="1" min="1" />
+          <button class="remove">Remove</button>
+            </div>
+          </td>
+          <td>$19.95</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="subtotal">Subtotal: $204.90</div>
+    <div class="checkout">
+      <button class="btn">Go to Checkout</button>
+    </div>
+  </div>
+</body>
+</html>
